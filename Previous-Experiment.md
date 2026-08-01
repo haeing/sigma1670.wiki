@@ -4,7 +4,7 @@
 
 **Title**
 
-Observation of Σ(1660) in the reaction K⁻p → Σ(1660)⁺π⁻
+Observation of Σ(1660) in the 1670-MeV Mass Region
 
 **Journal**
 
