@@ -59,7 +59,9 @@ Measured
 
 ## Figures
 
-(Insert original figures)
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar.png" width="70%"/>
+</div>
 
 
 ## Notes for This Study
