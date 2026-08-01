@@ -2,102 +2,50 @@
 
 ## Reference
 
-**Title**
-
-Observation of Σ(1660) in the 1670-MeV Mass Region
-
-**Journal**
-
-Physical Review Letters **25**, 58–61 (1970)
-
-**DOI**
-
-10.1103/PhysRevLett.25.58
-
+* Title : Observation of Σ(1660) in the 1670-MeV Mass Region
+* Journal : Physical Review Letters **25**, 58–61 (1970)
+* DOI : 10.1103/PhysRevLett.25.58
 
 ## Experiment
 
-**Facility**
-
-CERN 2-m Hydrogen Bubble Chamber
-
-**Reaction**
-
-K⁻p → Σ(1660)⁺π⁻
-
-(Σ(1660) is now established as Σ(1670).)
-
-**Beam momentum**
-
-4.2 GeV/c
-
-
-## Detector
-
-- 2-m liquid hydrogen bubble chamber
-- Charged-particle tracking from photographic images
-- Kinematic fitting using over-constrained final states
-
+* Detector : CERN 2-m Hydrogen Bubble Chamber
+* Reaction : K⁻p → Σ(1660)⁺π⁻ (Σ(1660) is now established as Σ(1670).)
+* Beam momentum : 4.2 GeV/c
 
 ## Analysis
-
-Measured
-
-- Production cross section
-- Production angular distribution
-- Momentum-transfer dependence
-- Decay channels of Σ(1660)
-
-
-## Main Results
-
-- First observation of Σ(1660) produced in K⁻p interactions.
-- The production cross section shows a strong dependence on momentum transfer.
-- Different production behaviors were observed for the Σπ and Λ(1405)π decay modes.
-- The results suggested that the production mechanism may be more complicated than expected and later motivated discussions on the existence of more than one resonance around 1670 MeV.
-
-
-## Figures
 
 <div align="center">
      <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar.png" width="70%"/>
 </div>
 
+To investigate the production mechanism of the Σ(1670), the events were divided into two regions according to the production angle:
+* (c) Forward region: $\cos\theta > -0.7$
+* (d) Backward region: $\cos\theta < -0.7$ 
 
-## Notes for This Study
+where $\theta$ is the angle between the target proton and the Σ(1670) system in the center-of-mass frame.
 
-- Compare production angular distributions with E72.
-- Investigate whether the momentum-transfer dependence can be reproduced.
-- Check if the observed behavior can be explained by modern amplitude analysis.
+For the study of the Λ(1405)π decay mode, the Σ⁺π⁻ combination was required to be consistent with the Λ(1405) mass.
+
+## Main Results
+
+* First observation of Σ(1660) produced in K⁻p interactions.
+* The production cross section shows a strong dependence on momentum transfer.
+* Different production behaviors were observed for the Σπ and Λ(1405)π decay modes.
+* The results suggested that the production mechanism may be more complicated than expected and later motivated discussions on the existence of more than one resonance around 1670 MeV.
 
 # Apsell et al. (1974)
 
 ## Reference
 
-**Title**
-
-Partial-Wave Analysis of the KN → Σπ Reactions
-
-**Journal**
-
-Physical Review D **10**, 1419 (1974)
-
-**DOI**
-
-10.1103/PhysRevD.10.1419
-
+* Title : Production and decay of Σ(1660)
+* Journal : Physical Review D **10**, 1419 (1974)
+* DOI : 10.1103/PhysRevD.10.1419
 
 ## Experiment
 
-Reaction
-
-KN → Σπ
-
-
-## Detector
-
-Bubble chamber
-
+* Detector : 31-in. BNL hydrogen bubble chamber
+* Reaction : K⁻p → Σ(1660)⁺π⁻ 
+* Beam Momentum : 2.87 GeV/c
 
 ## Analysis
 
