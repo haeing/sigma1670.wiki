@@ -1,215 +1,260 @@
-# Overview
+# Aguilar-Benitez et al. (1970)
 
-The Σ(1670) resonance has been investigated through both formation and production experiments since the late 1960s. While its existence is well established, several questions remain unresolved, including its decay structure, production mechanism, and the possibility of multiple overlapping resonances. Modern high-statistics measurements are still limited, particularly for production reactions. 
+## Reference
 
-# 1. History
+**Title**
 
-## PDG Review
+Observation of Σ(1660) in the reaction K⁻p → Σ(1660)⁺π⁻
 
-Current PDG information
+**Journal**
 
-- Resonance: Σ(1670)
-- I(Jᴾ) = 1(3/2⁻)
-- Mass ≈ 1670 MeV
-- Width ≈ 60 MeV
+Physical Review Letters **25**, 58–61 (1970)
 
-### Important discussion
+**DOI**
 
-The PDG review summarizes an unresolved issue originating from production experiments:
-
-- strong dependence of the Σπ / Σππ branching ratio on momentum transfer
-- possible existence of two nearby Σ resonances
-- possible relation to the Σ(1690)
-
-### Reference
-
-Tanabashi et al. (Particle Data Group),
-Review of Particle Physics,
-Phys. Rev. D 98, 030001 (2018)
-
-DOI: 10.1103/PhysRevD.98.030001
+10.1103/PhysRevLett.25.58
 
 
-# 2. Formation Experiments
+## Experiment
 
-## Purpose
+**Facility**
+
+CERN 2-m Hydrogen Bubble Chamber
+
+**Reaction**
+
+K⁻p → Σ(1660)⁺π⁻
+
+(Σ(1660) is now established as Σ(1670).)
+
+**Beam momentum**
+
+4.2 GeV/c
+
+
+## Detector
+
+- 2-m liquid hydrogen bubble chamber
+- Charged-particle tracking from photographic images
+- Kinematic fitting using over-constrained final states
+
+
+## Analysis
+
+Measured
+
+- Production cross section
+- Production angular distribution
+- Momentum-transfer dependence
+- Decay channels of Σ(1660)
+
+
+## Main Results
+
+- First observation of Σ(1660) produced in K⁻p interactions.
+- The production cross section shows a strong dependence on momentum transfer.
+- Different production behaviors were observed for the Σπ and Λ(1405)π decay modes.
+- The results suggested that the production mechanism may be more complicated than expected and later motivated discussions on the existence of more than one resonance around 1670 MeV.
+
+
+## Figures
+
+(Insert original figures)
+
+
+## Notes for This Study
+
+- Compare production angular distributions with E72.
+- Investigate whether the momentum-transfer dependence can be reproduced.
+- Check if the observed behavior can be explained by modern amplitude analysis.
+
+# Apsell et al. (1974)
+
+## Reference
+
+**Title**
+
+Partial-Wave Analysis of the KN → Σπ Reactions
+
+**Journal**
+
+Physical Review D **10**, 1419 (1974)
+
+**DOI**
+
+10.1103/PhysRevD.10.1419
+
+
+## Experiment
 
 Reaction
 
-K⁻p → Σ(1670)
+KN → Σπ
 
 
-## Bubble Chamber
+## Detector
 
-### Main references
-
-Prakhov et al.
-
-Phys. Rev. C 90, 065204 (2014)
-
-DOI : 10.1103/PhysRevC.90.065204
-
-### Measurements
-
-- differential cross section
-- angular distributions
-
-### Advantages
-
-- first systematic measurements
-
-### Limitations
-
-- low statistics
-- limited detector acceptance
-- no amplitude analysis
+Bubble chamber
 
 
-## Crystal Ball
+## Analysis
 
-Prakhov et al.
+- Partial-wave analysis
+- Isospin decomposition
+- Resonance parameter extraction
 
-Eur. Phys. J. A 55, 127 (2019)
 
-DOI : 10.1140/epja/i2019-12880-5
+## Main Results
+
+- Extracted partial-wave amplitudes for KN → Σπ.
+- Determined resonance parameters for Σ states.
+- Demonstrated that interference between different partial waves is important.
+- Provided one of the earliest PWA descriptions of the Σ resonance region.
+
+
+## Figures
+
+(Insert figures)
+
+
+
+## Notes for This Study
+
+- Useful reference for partial-wave formalism.
+- Can be compared with future amplitude analysis.
+
+# Timmermans et al. (1976)
+
+## Reference
+
+**Title**
+
+Production of Σ(1660) in K⁻p Interactions at 4.2 GeV/c
+
+**Journal**
+
+Nuclear Physics B **112**, 77–96 (1976)
+
+**DOI**
+
+10.1016/0550-3213(76)90491-0
+
+
+## Experiment
+
+Reaction
+
+K⁻p → Σ(1660)π
+
+Beam momentum
+
+4.2 GeV/c
+
+
+## Detector
+
+CERN 2-m Hydrogen Bubble Chamber
+
+
+## Analysis
+
+Measured
+
+- Production cross section
+- Branching ratios
+- Event yields
+- Mass distributions
+- Decay channels
+
+
+## Main Results
+
+- Measured production cross sections for several decay channels.
+- Determined branching fractions of Σ(1660).
+- Estimated event yields for each decay mode.
+- Provided quantitative information that is still widely used for yield estimations.
+
+
+## Figures
+
+(Insert tables and plots)
+
+
+## Notes for This Study
+
+- Main reference for yield estimation.
+- Compare branching ratios with modern measurements.
+- Estimate E72 expected yields.
+
+# Prakhov et al. (2014)
+
+## Reference
+
+**Title**
+
+Measurement of the K⁻p → π⁰Λ reaction using the Crystal Ball detector
+
+**Journal**
+
+Physical Review C **90**, 065204 (2014)
+
+**DOI**
+
+10.1103/PhysRevC.90.065204
+
+
+## Experiment
+
+Facility
+
+BNL AGS
 
 Reaction
 
 K⁻p → π⁰Λ
 
+
+## Detector
+
+Crystal Ball
+
+- NaI(Tl) electromagnetic calorimeter
+- Nearly 4π acceptance
+- Neutral-particle detection
+
+
+## Analysis
+
 Measured
 
-- differential cross section
+- Differential cross section
 - Λ polarization
 
-Advantages
 
-- excellent statistics
-- almost full angular coverage
+## Main Results
 
-Limitations
-
-- neutral channel only
-- no simultaneous coupled-channel fit
-
-Useful for E72
-
-- differential cross section comparison
-- acceptance validation
-- polarization comparison
-
-# 3. Production Experiments
-
-## Purpose
-
-Reaction
-
-K⁻p → Σ(1670)π
-
-Goal
-
-Study
-
-- decay modes
-- branching ratios
-- production mechanism
+- High-precision differential cross sections over a wide angular range.
+- Improved Λ polarization measurements.
+- Provided significantly better precision than the original bubble chamber data.
+- Frequently used as a benchmark for modern phenomenological analyses.
 
 
-## Aguilar-Benitez et al. (1970)
+## Figures
 
-Phys. Rev. Lett. 25, 58 (1970)
-
-DOI : 10.1103/PhysRevLett.25.58
-
-Reaction
-
-K⁻p → π⁻Σ(1670)+
-
-Main results
-
-- first production study
-- momentum-transfer dependence
-- evidence that Σπ and Λ(1405)π production behave differently
-
-Measured
-
-- production angular distribution
-- differential cross section
-
-Importance
-
-The momentum-transfer dependence later motivated the "two Σ(1670)" hypothesis summarized in the PDG.
-
-## Timmermans et al. (1976)
-
-Nucl. Phys. B 112, 77 (1976)
-
-DOI : 10.1016/0550-3213(76)90491-0
-
-Reaction
-
-K⁻p → Σ(1670)π
-
-Measured
-
-- cross sections
-- branching ratios
-- event yields
-- decay channels
-
-Importance
-
-This remains one of the most comprehensive production datasets and is widely used for yield estimation and decay-mode comparisons. 
-
-# 4. Partial Wave Analysis
-
-Several analyses performed
-
-KN → Σπ
-
-Measured
-
-- partial waves
-- resonance parameters
-
-Representative reference
-
-Apsell et al.
-
-Phys. Rev. D 10, 1419 (1974)
-
-DOI : 10.1103/PhysRevD.10.1419
-
-Limitations
-
-- model dependent
-- limited statistics
-- no modern coupled-channel analysis
+(Insert figures)
 
 
-# 5. Modern Analyses
+## Notes for This Study
 
-Recent works mainly revisit
+- Benchmark for E72 differential cross sections.
+- Acceptance comparison.
 
-- Crystal Ball measurements
-- coupled-channel fits
-- effective Lagrangian analyses
+# Comparison
 
-Representative reference
-
-Prakhov et al.
-
-Phys. Rev. C 90, 065204 (2014)
-
-DOI : 10.1103/PhysRevC.90.065204
-
-# 6. Summary
-
-| Experiment | Reaction | Observable | Strength | Limitation |
-|------------|----------|------------|----------|------------|
-| Bubble Chamber (1970th) | K⁻p→Σπ | dσ/dΩ | First measurements | Low statistics |
-| Crystal Ball (2004) | K⁻p→π⁰Λ | dσ/dΩ, PΛ | High precision | Neutral channel only |
-| Aguilar-Benitez (1970) | K⁻p→Σ(1670)π | Production angle | First production study | Limited statistics |
-| Timmermans (1976) | K⁻p→Σ(1670)π | Cross section, BR | Rich decay information | Bubble chamber limitations |
-| Apsell (1974) | KN→Σπ | Partial-wave analysis | First PWA | Old data |
+| Paper | Reaction | Detector | Observable | Main Contribution | Limitation |
+|-------|----------|----------|------------|-------------------|------------|
+| Aguilar-Benitez (1970) | K⁻p→Σ(1660)π | Bubble Chamber | Production | First observation | Low statistics |
+| Apsell (1974) | KN→Σπ | Bubble Chamber | PWA | First PWA | Old model |
+| Timmermans (1976) | K⁻p→Σ(1660)π | Bubble Chamber | BR, Cross section | Yield estimation | Bubble chamber |
+| Prakhov (2014) | K⁻p→π⁰Λ | Crystal Ball | dσ/dΩ, PΛ | Precision measurement | Neutral channel only |
 
