@@ -13,9 +13,11 @@
 * Beam momentum : 4.2 GeV/c
 
 ## Analysis
-
 <div align="center">
-     <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar.png" width="70%"/>
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar_sigmapipi.png" width="70%"/>
+</div>
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar_lambdapipi.png" width="70%"/>
 </div>
 
 To investigate the production mechanism of the Σ(1670), the events were divided into two regions according to the production angle:
