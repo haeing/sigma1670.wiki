@@ -13,9 +13,11 @@
 * Beam momentum : 4.2 GeV/c
 
 ## Analysis
+[[Reaction Channel#$\Sigma(1670)\pi\to\Sigma\pi\pi$]]
 <div align="center">
      <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar_sigmapipi.png" width="70%"/>
 </div>
+[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]
 <div align="center">
      <img src="https://github.com/haeing/sigma1670/wiki/fig/aguilar_lambdapipi.png" width="70%"/>
 </div>
