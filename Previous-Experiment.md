@@ -146,6 +146,7 @@ Dalitz-Miller analysis had been used.
      <img src="https://github.com/haeing/sigma1670/wiki/fig/timmermans_daliz.png" width="50%"/>
 </div>
 
+The analysis favors $J\^P\=\\frac32\^\-\$.
 
 # Prakhov et al. (2014)
 
