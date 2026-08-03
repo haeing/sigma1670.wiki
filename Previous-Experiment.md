@@ -49,7 +49,7 @@ where $\theta$ is the angle between the $K^-$ beam and the Σ(1670) system in th
 
 * Angle: the angle between the $K^-$ beam and the Σ(1670) system in the center-of-mass frame
 
-| Final State | -1.0 < cosθ* < -0.70 | 0.70 < cosθ* < 0.90 | 0.90 < cosθ* < 0.95 | 0.95 < cosθ* < 1.00 |
+| Final State | -1.0 < cosθ* < 0.70 | 0.70 < cosθ* < 0.90 | 0.90 < cosθ* < 0.95 | 0.95 < cosθ* < 1.00 |
 |-------------|---------------------:|--------------------:|--------------------:|--------------------:|
 | Λ(1405)π⁺ | 0.2 ± 0.1 | 6.5 ± 0.8 | 23.4 ± 2.4 | 27.1 ± 2.2 |
 | Σ⁰π⁺ | 1.6 ± 0.3 | 7.2 ± 1.0 | 12.6 ± 2.1 | 15.9 ± 4.0 |
