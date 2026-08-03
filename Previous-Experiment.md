@@ -123,7 +123,7 @@ The $3/2^-$ prediction(solid) described these angular distributions much better 
 | Figure | Reaction | Final  |
 |-------------|---------------------|--------------------|
 |(A)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Lambda(1405)\pi^+\pi^-\to \Sigma^+\pi^-\pi^+\pi^-$|
-|(B)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Sigma^0\pi^+\pi^-$|
+|(B)|[[Reaction Channel#$\Sigma(1670)\pi\to\Sigma\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Sigma^0\pi^+\pi^-$|
 |(C)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Lambda(1405)\pi^+\pi^-\to \Sigma^-\pi^+\pi^+\pi^-$|
 |(D)|[[Reaction Channel#$\Sigma(1670)\pi\to\Sigma\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Sigma^+\pi^0\pi^-$|
 
