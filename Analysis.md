@@ -38,7 +38,7 @@ or
 
 **Is an additional production amplitude (or resonance) required?**
 
-# 2. Relation to the Kamano Coupled-Channel Analysis
+# 2. Coupled-Channel Analysis (Kamano)
 
 Kamano et al. performed a dynamical coupled-channel analysis using only two-body reactions,
 
