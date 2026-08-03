@@ -86,3 +86,20 @@ where
 Since Timmermans provides only angular distributions integrated over the resonance mass, $G_R$ is absorbed into the normalization.
 Therefore, only $P(\theta)$ is fitted in the current analysis.
 
+# 4. Hypothesis H0
+
+The simplest hypothesis assumes both decay channels share exactly the same production shape.
+
+The production amplitude is
+
+$$
+F(x)=\exp\left[\frac{b_F}{2}(x-1)\right],
+$$
+
+where $x=\cos\theta$.
+
+The intensity is $I(x)=|F(x)|^2$.
+
+Each dataset has only an independent normalization $N_A,\ N_B,\ N_C,\ N_D$.
+
+
