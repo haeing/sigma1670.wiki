@@ -26,7 +26,7 @@ To investigate the production mechanism of the Σ(1670), the events were divided
 * (c) Forward region: $\cos\theta > -0.7$
 * (d) Backward region: $\cos\theta < -0.7$ 
 
-where $\theta$ is the angle between the target proton and the Σ(1670) system in the center-of-mass frame.
+where $\theta$ is the angle between the $K^-$ beam and the Σ(1670) system in the center-of-mass frame.
 
 
 # Apsell et al. (1974)
@@ -47,17 +47,8 @@ where $\theta$ is the angle between the target proton and the Σ(1670) system in
 ### Differential Cross Section
 * Unit: μb/sr
 
-* Angle: (CM frame)
-```
-                 Σ(1660)
-                    /
-                   /
-                  / θ*
-                 /
-K⁻  ---------------------------->
+* Angle: the angle between the $K^-$ beam and the Σ(1670) system in the center-of-mass frame
 
-p  <-----------------------------
-```
 | Final State | -1.0 < cosθ* < -0.70 | 0.70 < cosθ* < 0.90 | 0.90 < cosθ* < 0.95 | 0.95 < cosθ* < 1.00 |
 |-------------|---------------------:|--------------------:|--------------------:|--------------------:|
 | Λ(1405)π⁺ | 0.2 ± 0.1 | 6.5 ± 0.8 | 23.4 ± 2.4 | 27.1 ± 2.2 |
@@ -66,7 +57,9 @@ p  <-----------------------------
 The forward-peaked production suggests dominance of a small momentum-transfer process, typically associated with t-channel meson exchange.
 
 In the t-channel picture, the incoming kaon exchanges a strange meson (typically **K** or **K\*** ) with the target proton:
-
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/production_t_channel.png" width="40%"/>
+</div>
 The exchanged meson carries the momentum transfer
 
 $$
@@ -80,6 +73,15 @@ $$
 $$
 
 the production amplitude is enhanced at small $|t|$. As a result, the differential cross section exhibits a pronounced forward peak.
+
+
+### Spin Determination from the Adair Distribution
+* Adair angle : the angle, in the $\Sigma(1660)$ rest frame, between the incident $K^-$ beam direction and the momentum of the decay pion from $\Sigma(1660)\rightarrow\Lambda(1405)\pi$
+* Reaction : [[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/adair_angle.png" width="40%"/>
+</div>
+
 
 
 # Timmermans et al. (1976)
