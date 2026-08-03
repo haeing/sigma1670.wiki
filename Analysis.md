@@ -1,4 +1,4 @@
-## 1. Physics Motivation
+# 1. Physics Motivation
 
 The $\Sigma(1670)$ region has been studied mainly through the production reaction
 
@@ -37,3 +37,35 @@ The goal of this analysis is therefore
 or
 
 **Is an additional production amplitude (or resonance) required?**
+
+# 2. Relation to the Kamano Coupled-Channel Analysis
+
+Kamano et al. performed a dynamical coupled-channel analysis using only two-body reactions,
+
+$$
+\bar KN,\quad \pi\Sigma, \quad \pi\Lambda,\quad \eta\Lambda,\quad K\Xi.
+$$
+
+For the $I=1,\ J^P=3/2^-$ partial wave, they obtained the pole
+
+$$
+M_R=1669-i32~{\rm MeV}.
+$$
+
+The corresponding pole width is
+
+$$
+\Gamma=-2\,{\rm Im}(M_R)=64~{\rm MeV}.
+$$
+
+The extracted branching ratio is
+
+| Channel | Branching Ratio |
+|----------|----------------:|
+| $\pi\Sigma$ | 46.5 % |
+| $\bar KN$ | 12.1 % |
+| $\pi\Sigma^*$ | 30.9 % |
+
+The residue for $\bar KN\rightarrow\pi\Sigma$ is $R_{\pi\Sigma,\bar KN}=7.97e^{-i21^\circ}\ {\rm MeV}$.
+
+These quantities constrain the two-body $D_{13}$ resonance.
