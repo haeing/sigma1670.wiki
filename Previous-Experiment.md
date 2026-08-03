@@ -103,64 +103,18 @@ The $3/2^-$ prediction(solid) described these angular distributions much better 
 
 ## Reference
 
-**Title**
-
-Production of Σ(1660) in K⁻p Interactions at 4.2 GeV/c
-
-**Journal**
-
-Nuclear Physics B **112**, 77–96 (1976)
-
-**DOI**
-
-10.1016/0550-3213(76)90491-0
-
+* Title : Production of Σ(1660) in K⁻p Interactions at 4.2 GeV/c
+* Journal : Nuclear Physics B **112**, 77–106 (1976)
+* DOI : 10.1016/0550-3213(76)90491-0
 
 ## Experiment
 
-Reaction
-
-K⁻p → Σ(1660)π
-
-Beam momentum
-
-4.2 GeV/c
-
-
-## Detector
-
-CERN 2-m Hydrogen Bubble Chamber
-
+* Detector : CERN 2-m Hydrogen Bubble Chamber
+* Reaction : K⁻p → Σ(1660)π
+* Beam momentum : 4.2 GeV/c
 
 ## Analysis
 
-Measured
-
-- Production cross section
-- Branching ratios
-- Event yields
-- Mass distributions
-- Decay channels
-
-
-## Main Results
-
-- Measured production cross sections for several decay channels.
-- Determined branching fractions of Σ(1660).
-- Estimated event yields for each decay mode.
-- Provided quantitative information that is still widely used for yield estimations.
-
-
-## Figures
-
-(Insert tables and plots)
-
-
-## Notes for This Study
-
-- Main reference for yield estimation.
-- Compare branching ratios with modern measurements.
-- Estimate E72 expected yields.
 
 # Prakhov et al. (2014)
 
@@ -206,31 +160,4 @@ Measured
 - Differential cross section
 - Λ polarization
 
-
-## Main Results
-
-- High-precision differential cross sections over a wide angular range.
-- Improved Λ polarization measurements.
-- Provided significantly better precision than the original bubble chamber data.
-- Frequently used as a benchmark for modern phenomenological analyses.
-
-
-## Figures
-
-(Insert figures)
-
-
-## Notes for This Study
-
-- Benchmark for E72 differential cross sections.
-- Acceptance comparison.
-
-# Comparison
-
-| Paper | Reaction | Detector | Observable | Main Contribution | Limitation |
-|-------|----------|----------|------------|-------------------|------------|
-| Aguilar-Benitez (1970) | K⁻p→Σ(1660)π | Bubble Chamber | Production | First observation | Low statistics |
-| Apsell (1974) | KN→Σπ | Bubble Chamber | PWA | First PWA | Old model |
-| Timmermans (1976) | K⁻p→Σ(1660)π | Bubble Chamber | BR, Cross section | Yield estimation | Bubble chamber |
-| Prakhov (2014) | K⁻p→π⁰Λ | Crystal Ball | dσ/dΩ, PΛ | Precision measurement | Neutral channel only |
 
