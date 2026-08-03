@@ -69,3 +69,20 @@ The extracted branching ratio is
 The residue for $\bar KN\rightarrow\pi\Sigma$ is $R_{\pi\Sigma,\bar KN}=7.97e^{-i21^\circ}\ {\rm MeV}$.
 
 These quantities constrain the two-body $D_{13}$ resonance.
+
+# 3. Basic Assumption
+
+Assume the production amplitude can be factorized as
+
+$$
+\mathcal A=P(\theta)\times G_R\times g.
+$$
+
+where
+* $P(\theta)$ : production amplitude
+* $G_R$ : resonance propagator
+* $g$ : decay coupling
+
+Since Timmermans provides only angular distributions integrated over the resonance mass, $G_R$ is absorbed into the normalization.
+Therefore, only $P(\theta)$ is fitted in the current analysis.
+
