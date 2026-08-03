@@ -114,7 +114,7 @@ The $3/2^-$ prediction(solid) described these angular distributions much better 
 * Beam momentum : 4.2 GeV/c
 
 ## Analysis
-
+### Evidence for Two Σ(1660) States
 * Angle: the angle between the target proton and the Σ(1670) system in the center-of-mass frame
 <div align="center">
      <img src="https://github.com/haeing/sigma1670/wiki/fig/timmermans_production_angle.png" width="50%"/>
