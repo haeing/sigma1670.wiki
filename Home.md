@@ -1,8 +1,7 @@
 Welcome to the sigma1670 wiki!
 
-* [[Physics Motivation]]
-* [[Previous Experiment]]
 * [[Reaction Channel]]
+* [[Previous Experiment]]
 * [[Analysis]]
 * [[New Experiment]]
 * [[Reference]]
