@@ -85,7 +85,7 @@ the production amplitude is enhanced at small $|t|$. As a result, the differenti
 ### Parity Determination
 
 After assigning $J\=\\frac\{3\}\{2\}\,$ the authors compared the positive- and negative-parity hypotheses using the Stodolsky-Sakurai model.
-Under the assumption of dominant $t$-channel $K^*$ exchange, the exchanged $K^*$ is treated analogously to a massive virtual photon. The production amplitude can then be written in terms of electromagnetic-like multipoles.
+Under the assumption of dominant t-channel K* exchange, the exchanged K* is treated analogously to a massive virtual photon. The production amplitude can then be written in terms of electromagnetic-like multipoles.
 
 | Spin-parity hypothesis | Multipole structure |
 |:-----------------------|:--------------------|
@@ -115,9 +115,17 @@ The $3/2^-$ prediction(solid) described these angular distributions much better 
 
 ## Analysis
 
+* Angle: the angle between the target proton and the Σ(1670) system in the center-of-mass frame
 <div align="center">
      <img src="https://github.com/haeing/sigma1670/wiki/fig/timmermans_production_angle.png" width="50%"/>
 </div>
+
+| Figure | Reaction | Final  |
+|-------------|---------------------|--------------------|
+|(A)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Lambda(1405)\pi^+\pi^-\to \Sigma^+\pi^-\pi^+\pi^-$|
+|(B)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Sigma^0\pi^+\pi^-$|
+|(C)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Lambda(1405)\pi^+\pi^-\to \Sigma^-\pi^+\pi^+\pi^-$|
+|(D)|[[Reaction Channel#$\Sigma(1670)\pi\to\Sigma\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Sigma^+\pi^0\pi^-$|
 
 <div align="center">
      <img src="https://github.com/haeing/sigma1670/wiki/fig/timmermans_adair_angle.png" width="50%"/>
