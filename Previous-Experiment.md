@@ -115,7 +115,13 @@ The $3/2^-$ prediction(solid) described these angular distributions much better 
 
 ## Analysis
 
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/timmermans_production_angle.png" width="50%"/>
+</div>
 
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/timmermans_adair_angle.png" width="50%"/>
+</div>
 # Prakhov et al. (2014)
 
 ## Reference
