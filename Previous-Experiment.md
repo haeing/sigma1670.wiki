@@ -82,6 +82,21 @@ the production amplitude is enhanced at small $|t|$. As a result, the differenti
      <img src="https://github.com/haeing/sigma1670/wiki/fig/adair_angle.png" width="40%"/>
 </div>
 
+### Parity Determination
+
+After assigning $J\=\\frac\{3\}\{2\}\,$ the authors compared the positive- and negative-parity hypotheses using the Stodolsky-Sakurai model.
+Under the assumption of dominant $t$-channel $K^*$ exchange, the exchanged $K^*$ is treated analogously to a massive virtual photon. The production amplitude can then be written in terms of electromagnetic-like multipoles.
+
+| Spin-parity hypothesis | Multipole structure |
+|:-----------------------|:--------------------|
+| $J^P=3/2^+$ | Predominantly $M1$ |
+| $J^P=3/2^-$ | $E1$ and $L1$ |
+
+<div align="center">
+     <img src="https://github.com/haeing/sigma1670/wiki/fig/apsell_spin_parity.png" width="40%"/>
+</div>
+
+The $3/2^-$ prediction(solid) described these angular distributions much better than the restricted $3/2^+$ prediction(dashed).
 
 
 # Timmermans et al. (1976)
