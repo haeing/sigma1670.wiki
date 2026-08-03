@@ -102,4 +102,19 @@ The intensity is $I(x)=|F(x)|^2$.
 
 Each dataset has only an independent normalization $N_A,\ N_B,\ N_C,\ N_D$.
 
+H0 assumes
+
+$$
+\frac{dN}{d\cos\theta}\propto I(\theta)
+$$
+
+is identical for
+
+* $\Sigma\pi$
+* $\Lambda(1405)\pi$
+
+Only the total yield differs.
+
+Therefore, if H0 is true, both decay channels originate from one common production mechanism.
+
 
