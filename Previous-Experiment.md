@@ -127,7 +127,7 @@ The $3/2^-$ prediction(solid) described these angular distributions much better 
 |(C)|[[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Lambda(1405)\pi^+\pi^-\to \Sigma^-\pi^+\pi^+\pi^-$|
 |(D)|[[Reaction Channel#$\Sigma(1670)\pi\to\Sigma\pi\pi$]]|$K^-p\to\Sigma(1670)^+\pi^-\to \Sigma^+\pi^0\pi^-$|
 
-# 4. Spin Determination
+### Spin Determination
 
 The spin analysis was performed using the **Adair angular distribution**.
 Only the forward-produced [[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]] sample was used.
@@ -138,7 +138,7 @@ Only the forward-produced [[Reaction Channel#$\Sigma(1670)\pi\to\Lambda\pi\pi$]]
 
 The data favor $J\=\\frac32\$.
 
-# 5. Parity Determination
+### Parity Determination
 
 Dalitz-Miller analysis had been used.
 
