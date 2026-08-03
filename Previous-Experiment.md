@@ -28,14 +28,6 @@ To investigate the production mechanism of the Σ(1670), the events were divided
 
 where $\theta$ is the angle between the target proton and the Σ(1670) system in the center-of-mass frame.
 
-For the study of the Λ(1405)π decay mode, the Σ⁺π⁻ combination was required to be consistent with the Λ(1405) mass.
-
-## Main Results
-
-* First observation of Σ(1660) produced in K⁻p interactions.
-* The production cross section shows a strong dependence on momentum transfer.
-* Different production behaviors were observed for the Σπ and Λ(1405)π decay modes.
-* The results suggested that the production mechanism may be more complicated than expected and later motivated discussions on the existence of more than one resonance around 1670 MeV.
 
 # Apsell et al. (1974)
 
@@ -52,30 +44,43 @@ For the study of the Λ(1405)π decay mode, the Σ⁺π⁻ combination was requi
 * Beam Momentum : 2.87 GeV/c
 
 ## Analysis
+### Differential Cross Section
+* Unit: μb/sr
 
-- Partial-wave analysis
-- Isospin decomposition
-- Resonance parameter extraction
+* Angle: (CM frame)
+```
+                 Σ(1660)
+                    /
+                   /
+                  / θ*
+                 /
+K⁻  ---------------------------->
 
+p  <-----------------------------
+```
+| Final State | -1.0 < cosθ* < -0.70 | 0.70 < cosθ* < 0.90 | 0.90 < cosθ* < 0.95 | 0.95 < cosθ* < 1.00 |
+|-------------|---------------------:|--------------------:|--------------------:|--------------------:|
+| Λ(1405)π⁺ | 0.2 ± 0.1 | 6.5 ± 0.8 | 23.4 ± 2.4 | 27.1 ± 2.2 |
+| Σ⁰π⁺ | 1.6 ± 0.3 | 7.2 ± 1.0 | 12.6 ± 2.1 | 15.9 ± 4.0 |
 
-## Main Results
+The forward-peaked production suggests dominance of a small momentum-transfer process, typically associated with t-channel meson exchange.
 
-- Extracted partial-wave amplitudes for KN → Σπ.
-- Determined resonance parameters for Σ states.
-- Demonstrated that interference between different partial waves is important.
-- Provided one of the earliest PWA descriptions of the Σ resonance region.
+In the t-channel picture, the incoming kaon exchanges a strange meson (typically **K** or **K\*** ) with the target proton:
 
+The exchanged meson carries the momentum transfer
 
-## Figures
+$$
+t\=\(p\_\{K\^\-\}\-p\_\{\\Sigma\(1660\)\}\)\^2\,
+$$
 
-(Insert figures)
+When the produced resonance travels close to the beam direction, the momentum transfer becomes small ($|t| \rightarrow 0$). Since the meson propagator behaves approximately as
 
+$$
+\\frac\{1\}\{t\-m\_\{\\rm ex\}\^2\}\,
+$$
 
+the production amplitude is enhanced at small $|t|$. As a result, the differential cross section exhibits a pronounced forward peak.
 
-## Notes for This Study
-
-- Useful reference for partial-wave formalism.
-- Can be compared with future amplitude analysis.
 
 # Timmermans et al. (1976)
 
