@@ -71,9 +71,6 @@ The residue for $\bar KN\rightarrow\pi\Sigma$ is $R_{\pi\Sigma,\bar KN}=7.97e^{-
 
 These quantities constrain the two-body $D_{13}$ resonance.
 
-# Formation data Analysis
-
-
 # Basic Assumption
 
 Assume the production amplitude can be factorized as
