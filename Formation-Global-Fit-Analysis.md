@@ -1,4 +1,4 @@
-## Purpose
+# Purpose
 
 The code performs a **global fit** to the differential cross sections of
 the formation reaction
@@ -103,18 +103,6 @@ $$
 $$
 
 The code parameterizes this behavior directly through the Legendre coefficients.
-
-
-# Global χ²
-
-For every channel, beam momentum, and angular point,
-
-$$
-\chi^2=\sum\left(\frac{y_i-y_{\rm model}}{\sigma_i}\right)^2.
-$$
-
-The fit minimizes one common χ² using a shared parameter set.
-
 
 # Free Parameters
 |Parameter|Meaning|
