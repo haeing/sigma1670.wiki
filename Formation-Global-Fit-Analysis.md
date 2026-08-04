@@ -137,7 +137,7 @@ The fit minimizes one common χ² using a shared parameter set.
 * Same model shared by all charge channels.
 * No positivity constraint on $d\sigma/d\Omega$.
 
-# 11. Physics Interpretation
+# Physics Interpretation
 
 This code does not directly fit a $D_{13}$ amplitude.
 
