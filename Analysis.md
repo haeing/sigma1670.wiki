@@ -1,4 +1,4 @@
-# 1. Physics Motivation
+# Physics Motivation
 
 The $\Sigma(1670)$ region has been studied mainly through the production reaction
 
@@ -38,7 +38,8 @@ or
 
 **Is an additional production amplitude (or resonance) required?**
 
-# 2. Coupled-Channel Analysis (Kamano)
+
+# Coupled-Channel Analysis (Kamano)
 
 Kamano et al. performed a dynamical coupled-channel analysis using only two-body reactions,
 
@@ -70,7 +71,10 @@ The residue for $\bar KN\rightarrow\pi\Sigma$ is $R_{\pi\Sigma,\bar KN}=7.97e^{-
 
 These quantities constrain the two-body $D_{13}$ resonance.
 
-# 3. Basic Assumption
+# Formation data Analysis
+
+
+# Basic Assumption
 
 Assume the production amplitude can be factorized as
 
@@ -85,36 +89,5 @@ where
 
 Since Timmermans provides only angular distributions integrated over the resonance mass, $G_R$ is absorbed into the normalization.
 Therefore, only $P(\theta)$ is fitted in the current analysis.
-
-# 4. Hypothesis H0
-
-The simplest hypothesis assumes both decay channels share exactly the same production shape.
-
-The production amplitude is
-
-$$
-F(x)=\exp\left[\frac{b_F}{2}(x-1)\right],
-$$
-
-where $x=\cos\theta$.
-
-The intensity is $I(x)=|F(x)|^2$.
-
-Each dataset has only an independent normalization $N_A,\ N_B,\ N_C,\ N_D$.
-
-H0 assumes
-
-$$
-\frac{dN}{d\cos\theta}\propto I(\theta)
-$$
-
-is identical for
-
-* $\Sigma\pi$
-* $\Lambda(1405)\pi$
-
-Only the total yield differs.
-
-Therefore, if H0 is true, both decay channels originate from one common production mechanism.
 
 
