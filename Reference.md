@@ -10,7 +10,7 @@
 
 | Year | Title | Author | DOI | File |
 |------|--------|--------|-----|------|
-| 1968 | The KN Interaction from 800 to 1200 MeV/c(I). K-p Cross sections | Armenteros et al. | 10.1016/0550-3213(68)90241-1 | `armenteros1.pdf |
+| 1968 | The KN Interaction from 800 to 1200 MeV/c(I). K-p Cross sections | Armenteros et al. | 10.1016/0550-3213(68)90241-1 | `armenteros1.pdf` |
 | 1970 | K⁻p Cross Sections from 440 to 800 MeV/c | Armenteros et al. | 10.1016/0550-3213(70)90461-X | `armenteros2.pdf` |
 | 1975 | K⁻p Cross Sections Between 1.1 and 1.4 GeV/c | Griselin et al. | 10.1016/0550-3213(75)90569-6 | `griselin.pdf` |
 | 2004 | K⁻p → π⁰π⁰Σ⁰ at pK⁻ = 514–750 MeV/c and Comparison with Other π⁰π⁰ Production | Prakhov et al. | 10.1103/PhysRevC.70.034605 | `prakhov.pdf` |
