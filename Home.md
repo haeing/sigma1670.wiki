@@ -4,7 +4,7 @@ Welcome to the sigma1670 wiki!
 * [[Previous Experiment]]
 * [[Analysis]]
 * [[Formation Global Fit Analysis]]
-* [[Formation Amplitude Fit]]
+* [[Formation Amplitude Analysis]]
 * [[E42 Analysis]]
 * [[E72 Analysis]]
 * [[New Experiment]]
