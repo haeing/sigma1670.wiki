@@ -19,6 +19,7 @@
 
 | Year | Title | Author | DOI | File |
 |------|--------|--------|-----|------|
+| 2013 | Partial-wave analysis of KN scattering reactions | Zhang et al. | 10.1103/PhysRevC.88.035204 | `zhang.pdf` |
 | 2014 | Dynamical Coupled-Channels Model of K⁻p Reactions (I): Determination of Partial-Wave Amplitudes | Kamano et al. | arXiv:1407.6839 | `kamano1.pdf` |
 | 2015 | Dynamical Coupled-Channels Model of K⁻p Reactions II: Extraction of Hyperon Resonances | Kamano et al. | 10.1103/PhysRevC.92.025205 | `kamano2.pdf` |
 | 2019 | Hyperon II: Properties of Excited Hyperons | Sarantsev et al. | 10.1140/epja/i2019-12880-5 | `sarantsev.pdf` |
