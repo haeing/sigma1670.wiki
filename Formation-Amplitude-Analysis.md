@@ -52,9 +52,10 @@ Exact channel kinematics
             │
             ▼
 Complex isospin partial waves
-  ├── I=0: S01 and D03
-  └── I=1: S11 and D13
-                  └── energy-dependent Sigma(1670) pole
+  ├── I=0: S01, P01 and D03
+  └── I=1: S11, P11 and D13
+                  ├── energy-dependent Sigma(1660) P11 pole
+                  └── energy-dependent Sigma(1670) D13 pole
             │
             ▼
 Construct spin amplitudes
@@ -70,7 +71,7 @@ d sigma/d Omega = (q_c/k)(|F_c|^2 + |G_c|^2)
             ▼
 950-point global chi-square
   ├── differential-cross-section likelihood
-  └── optional Kamano mass/width Gaussian prior
+  └── optional external mass/width Gaussian priors
             │
             ▼
 Minuit2 multi-start minimization
@@ -131,19 +132,26 @@ The initial model contains:
 | Isospin | Partial wave | Role in version 1 |
 |---:|---|---|
 | 0 | $S_{01}=T^0_{0+}$ | Complex smooth background |
+| 0 | $P_{01}=T^0_{1-}$ | Complex constant background |
 | 0 | $D_{03}=T^0_{2-}$ | Complex constant background |
 | 1 | $S_{11}=T^1_{0+}$ | Complex smooth background |
+| 1 | $P_{11}=T^1_{1-}$ | Complex background plus $\Sigma(1660)$ pole |
 | 1 | $D_{13}=T^1_{2-}$ | Complex background plus $\Sigma(1670)$ pole |
 
-With only S and D waves,
+With the S, P and D waves used in the updated model,
 
 $$
-F^I=T^I_S+2T^I_D P_2(\cos\theta),
+F^I=T^I_S+T^I_P P_1(\cos\theta)+2T^I_D P_2(\cos\theta),
 $$
 
 $$
-G^I=-T^I_D P_2^1(\cos\theta).
+G^I=-T^I_P P_1^1(\cos\theta)-T^I_D P_2^1(\cos\theta).
 $$
+
+The odd $P_1(\cos\theta)$ term permits the forward--backward asymmetry through
+$S$--$P$ and $P$--$D$ interference. This is particularly important for the
+$\Sigma^+\pi^-$ distributions, which the S+D-only model was forced to describe
+with an exactly forward--backward-symmetric cross section.
 
 The constant imaginary part of $S_{01}$ is fixed to zero. This chooses the
 otherwise unobservable overall amplitude phase.
@@ -166,10 +174,43 @@ $$
 S_{11}(W)=b_0+b_1z+i(c_0+c_1z).
 $$
 
-The $D_{03}$ and non-resonant $D_{13}$ backgrounds are complex constants.
+The $P_{01}$, non-resonant $P_{11}$, $D_{03}$ and non-resonant $D_{13}$
+backgrounds are complex constants.
 This is a deliberately small model. Additional energy dependence or partial
 waves should only be added after inspecting residuals and model-comparison
 metrics.
+
+## Sigma(1660) P11 pole
+
+The update adds an explicit $I=1$, $J^P=1/2^+$ pole to the $P_{11}$ wave,
+
+$$
+T^{I=1}_{P11}(W)=B_{P11}+
+g_{P11}e^{i\phi_{P11}}
+\frac{M_{1660}\Gamma_{1660}}
+{M_{1660}^2-W^2-iM_{1660}\Gamma_{1660}(W)}.
+$$
+
+The broad external constraints follow the conventional Breit--Wigner ranges
+in the [PDG 2025 $\Sigma(1660)$ listing](https://pdg.lbl.gov/2025/listings/rpp2025-list-sigma-1660.pdf):
+$M=1640$--$1680$ MeV and $\Gamma=100$--$300$ MeV. The implementation uses
+$M_{1660}=1.660\pm0.020$ GeV and
+$\Gamma_{1660}=0.200\pm0.100$ GeV as deliberately weak Gaussian priors.
+
+The nominal width fractions are $B_{\bar KN}=0.10$,
+$B_{\Sigma\pi}=0.37$ and $B_{\rm other}=0.53$. For its P-wave two-body
+channels,
+
+$$
+R_c^{(P)}(W)=
+\left(\frac{p_c(W)}{p_c(M_{1660})}\right)^3
+\frac{M_{1660}}{W}
+\frac{z_R^2+1}{z^2+1},
+\qquad z=p_c(W)R.
+$$
+
+These branching fractions and the constant `other` term are effective model
+inputs, not quantities extracted by this fit.
 
 ## Sigma(1670) D13 pole
 
@@ -260,14 +301,17 @@ mb/sr. At this stage the amplitude scale is empirical; matching it to an
 external S-matrix or residue convention requires an explicit normalization
 conversion.
 
-## Kamano prior
+## External priors
 
-The optional prior is
+The optional prior combines the Kamano-inspired $\Sigma(1670)$ constraint and
+the broad PDG-inspired $\Sigma(1660)$ constraint,
 
 $$
 \chi^2_{\rm prior}=
 \left(\frac{M_R-1.669}{0.007}\right)^2+
-\left(\frac{\Gamma_R-0.064}{0.012}\right)^2.
+\left(\frac{\Gamma_R-0.064}{0.012}\right)^2+
+\left(\frac{M_{1660}-1.660}{0.020}\right)^2+
+\left(\frac{\Gamma_{1660}-0.200}{0.100}\right)^2.
 $$
 
 The total minimized function is
@@ -289,7 +333,8 @@ The default is 24 starts:
 
 ```bash
 cd formation
-root -l -b -q 'fit-formation-amplitude.cc()'
+root -l -b -q -e '.L fit-formation-amplitude.cc+' \
+  -e 'fit_formation_amplitude(24,true);'
 ```
 
 The arguments are
@@ -301,7 +346,8 @@ fit_formation_amplitude(numberOfStarts, useKamanoMassWidthPrior)
 For example, a 64-start data-only fit is
 
 ```bash
-root -l -b -q 'fit-formation-amplitude.cc(64,false)'
+root -l -b -q -e '.L fit-formation-amplitude.cc+' \
+  -e 'fit_formation_amplitude(64,false);'
 ```
 
 ### Local-minimum diagnostics
@@ -313,13 +359,16 @@ For each start the code stores
 - $\chi^2_{\rm data}$ and $\chi^2_{\rm prior}$;
 - fitted pole mass $M$;
 - fitted width $\Gamma$.
+- fitted $\Sigma(1660)$ mass $M_{1660}$ and width $\Gamma_{1660}$.
 
-The diagnostic PDF contains four views:
+The diagnostic PDF contains six views:
 
 1. the distribution of final $\chi^2_{\rm total}$ values;
 2. final $\chi^2$ versus start index;
-3. the fitted solutions in the $M$--$\Gamma$ plane;
-4. $\Delta\chi^2$ versus fitted mass.
+3. the $\Sigma(1670)$ solutions in the $M$--$\Gamma$ plane;
+4. the $\Sigma(1660)$ solutions in the $M_{1660}$--$\Gamma_{1660}$ plane;
+5. $\Delta\chi^2$ versus fitted $\Sigma(1670)$ mass;
+6. $\Delta\chi^2$ versus fitted $\Sigma(1660)$ mass.
 
 The corresponding ROOT `TNtuple`, `multistart_trials`, preserves every trial
 for later clustering or a larger ensemble study.
@@ -343,45 +392,49 @@ The macro writes:
 | `Formation_Amplitude_MultiStart.pdf` | Final-$\chi^2$ distribution and solution-basin plots |
 | `Formation_Amplitude_MultiStart.root` | All trial results, graphs and `multistart_trials` ntuple |
 
-## First 24-start result
+## Updated S+P+D result
 
-With the Kamano mass/width prior enabled, the first implementation gives
-approximately
+With both external priors enabled, the deterministic 32-start update gives
 
 $$
-\chi^2_{\rm data}/ndf=3339.2/935,
+\chi^2_{\rm data}/ndf=2191.11/927,
 \qquad
-\chi^2_{\rm prior}=11.45.
+\chi^2_{\rm prior}=8.47.
 $$
 
-The lowest solution was reached independently from multiple starting points,
-but other local minima were also found. The fit quality is substantially better
-than the common-channel Legendre/Breit--Wigner model, but
-$\chi^2/ndf\simeq3.6$ is still unacceptable for a precision amplitude
-interpretation.
+For comparison, the earlier S+D-only fit had
+$\chi^2_{\rm data}=3339.19$ for 935 degrees of freedom. Adding eight
+parameters lowers the data chi-square by about 1148. The channel contributions
+change to
 
-For the deterministic 24-start ensemble, the lowest total chi-square basin is
+| Channel | $\chi^2$ after S+P+D update |
+|---|---:|
+| $\Sigma^+\pi^-$ | 770.80 |
+| $\Sigma^-\pi^+$ | 939.83 |
+| $\Sigma^0\pi^0$ | 480.49 |
 
-$$
-\chi^2_{\rm total}=3350.65,
-$$
+The $\Sigma^+\pi^-$ contribution fell from about 1807.6 to 770.8. This strong
+improvement confirms that the missing odd-wave interference was a major cause
+of that channel's poor angular fit. The total $\chi^2/ndf\simeq2.36$ remains
+too large for a precision resonance determination.
 
-and is reached by starts 6, 17 and 20. A nearby competing basin occurs around
-$\chi^2_{\rm total}=3361.47$, while several higher basins populate the range
-from roughly 3391 to 3513. This is direct evidence that the likelihood has
-multiple local minima. The repeated lowest solution is the best basin found so
-far, not a proof of the absolute global minimum.
-
-The initial pole solution is near
+The best solution found has
 
 $$
-M_R\simeq1.6515\ {\rm GeV},\qquad
-\Gamma_R\simeq0.0913\ {\rm GeV},
+M_{1670}=1.67660\ {\rm GeV},\qquad
+\Gamma_{1670}=0.05221\ {\rm GeV},
 $$
 
-which is in tension with the Kamano prior. This should be treated as evidence
-that the minimal background/wave content or systematic-error treatment is
-incomplete, not as a new pole measurement.
+$$
+M_{1660}=1.67171\ {\rm GeV},\qquad
+\Gamma_{1660}=0.44465\ {\rm GeV}.
+$$
+
+The fitted $\Sigma(1660)$ width is much broader than the PDG-centered prior.
+Together with the multiple final-$\chi^2$ basins, this shows that the data can
+identify a strong P-wave component but cannot yet cleanly separate a physical
+$\Sigma(1660)$ pole from the constant $P_{11}$ background. These numbers are
+therefore effective model parameters, not a new $\Sigma(1660)$ measurement.
 
 ## Interpretation limits
 
@@ -391,8 +444,8 @@ This first version does not yet include:
 - polarization observables;
 - experimental normalization nuisance parameters;
 - correlated systematic uncertainties;
-- explicit $\Lambda$ and other $\Sigma$ poles;
-- P waves or higher waves;
+- explicit $\Lambda$ and additional $\Sigma$ poles;
+- higher waves beyond D waves;
 - Coulomb corrections;
 - a no-pole likelihood-ratio comparison;
 - profile-likelihood maps for the amplitude model;
@@ -405,13 +458,13 @@ Barrelet-like ambiguities.
 ## Planned update sequence
 
 1. Add per-channel and per-momentum residual diagnostics.
-2. Fit a background-only model and compare it with the one-pole model.
+2. Fit background-only and pole-removed variants and compare them with the two-pole model.
 3. Perform pseudo-data closure tests using known injected amplitudes.
 4. Add normalization nuisance parameters when systematic uncertainties are known.
 5. Add only the partial waves required by residuals and information criteria.
 6. Replace the phenomenological pole with a unitary K-matrix or coupled-channel form.
 7. Convert external residues to the code convention and add correlated priors.
-8. Only after the one-pole model is stable, test an optional second D13 pole.
+8. Only after the present pole content is stable, test an optional second D13 pole.
 
 This page should be updated together with every change in amplitude convention,
 wave content, prior definition or data treatment.
