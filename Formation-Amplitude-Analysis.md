@@ -340,14 +340,15 @@ root -l -b -q -e '.L fit-formation-amplitude.cc+' \
 The arguments are
 
 ```cpp
-fit_formation_amplitude(numberOfStarts, useKamanoMassWidthPrior)
+fit_formation_amplitude(numberOfStarts, useKamanoMassWidthPrior,
+                        writeProfileChi2Maps, profileGridBins)
 ```
 
 For example, a 64-start data-only fit is
 
 ```bash
 root -l -b -q -e '.L fit-formation-amplitude.cc+' \
-  -e 'fit_formation_amplitude(64,false);'
+  -e 'fit_formation_amplitude(64,false,true,21);'
 ```
 
 ### Local-minimum diagnostics
@@ -380,6 +381,30 @@ but a finite random multi-start ensemble cannot mathematically prove that it
 is the global minimum. A targeted profile-likelihood scan and larger start
 ensemble are still required for that claim.
 
+### Two-dimensional profile chi-square maps
+
+The code also calculates genuine two-dimensional profile maps for
+$(M_{1670},\Gamma_{1670})$ and $(M_{1660},\Gamma_{1660})$. At every grid point,
+the displayed mass and width are fixed while all other 21 amplitude parameters
+are minimized again. Thus the color represents
+
+$$
+\Delta\chi^2(M,\Gamma)=
+\min_{\text{other parameters}}\chi^2(M,\Gamma)-\chi^2_{\min},
+$$
+
+not the density of random starting points. The default grid is $21\times21$.
+The white contours are drawn at $\Delta\chi^2=2.30$, $6.18$ and $11.83$, the
+usual asymptotic 68.3%, 95.4% and 99.7% levels for two profiled parameters.
+These coverage interpretations remain approximate because the model has
+nonlinearities, parameter bounds and multiple minima.
+
+The current grid minima occur near
+$M_{1670}=1.675$ GeV, $\Gamma_{1670}=0.054$ GeV and
+$M_{1660}=1.672$ GeV, $\Gamma_{1660}=0.457$ GeV, consistent with the
+continuous best fit within the grid spacing. The $\Sigma(1660)$ map should be
+read primarily as a pole/background identifiability diagnostic.
+
 ## Outputs
 
 The macro writes:
@@ -391,6 +416,8 @@ The macro writes:
 | `Formation_Amplitude_Fit_Summary.md` | Machine-readable fit summary in Markdown |
 | `Formation_Amplitude_MultiStart.pdf` | Final-$\chi^2$ distribution and solution-basin plots |
 | `Formation_Amplitude_MultiStart.root` | All trial results, graphs and `multistart_trials` ntuple |
+| `Formation_Amplitude_Profile_Chi2.pdf` | Profile $\Delta\chi^2$ maps for the 1660 and 1670 mass--width planes |
+| `Formation_Amplitude_Profile_Chi2.root` | Raw profile $\chi^2$, $\Delta\chi^2$ histograms and reference minimum |
 
 ## Updated S+P+D result
 
