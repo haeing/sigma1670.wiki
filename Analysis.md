@@ -1,90 +1,219 @@
-# Physics Motivation
+## Motivation
 
-The $\Sigma(1670)$ region has been studied mainly through the production reaction
+The goal of this study is to determine whether the production data reported by Timmermans can be consistently described by the same $\Sigma(1670)$ resonance extracted from the formation experiment.
+
+The key question is:
+
+Can the production angular distributions be explained by a single $D_{13}$ resonance constrained by the formation data, or is an additional resonance (or production mechanism) required?
+
+# Formation vs Production
+
+Although both experiments involve the same resonance, they probe different reaction mechanisms.
+
+Formation experiment
 
 $$
-K^- p \rightarrow \Sigma(1670)\pi^-.
+K^-p\rightarrow\Sigma(1670)\rightarrow\Sigma\pi
 $$
 
-The $\Sigma(1670)$ subsequently decays through two different channels:
+Production experiment
 
 $$
-\Sigma(1670)\rightarrow\Sigma\pi,
+K^-p\rightarrow\pi\Sigma(1670)\rightarrow\pi\Sigma\pi
+$$
+
+The resonance is common, but the production process is different.
+
+
+# What is shared between the two experiments?
+
+The resonance itself should be universal.
+
+Therefore the following quantities should be common:
+
+* Pole mass
+* Pole width
+* Energy-dependent width
+* Spin-parity
+* Isospin
+* Decay couplings
+
+These quantities should be determined primarily by the formation experiment.
+
+
+# What is different?
+
+Formation only measures
+
+$$
+\bar KN\rightarrow\Sigma(1670).
+$$
+
+Production measures
+
+$$
+\bar KN\rightarrow\pi\Sigma(1670).
+$$
+
+Therefore the production vertex is different.
+
+A new production amplitude must be introduced.
+
+For example,
+
+$$
+P(W,\theta)
 $$
 
 or
 
 $$
-\Sigma(1670)\rightarrow\Lambda(1405)\pi\rightarrow\Sigma\pi\pi.
+P_\lambda(W,\theta)
 $$
 
-The Timmermans experiment measured the production angular distributions for both decay modes.
-
-Interestingly,
-
-* $\Sigma\pi$ exhibits both forward and backward enhancement.
-
-* $\Lambda(1405)\pi$ is strongly forward peaked.
-
-Historically this was interpreted as possible evidence for two nearby $\Sigma$ resonances.
-
-However, another possibility is that only one $D_{13}$ resonance exists, while the production mechanism or interference differs between decay channels.
-
-The goal of this analysis is therefore
-
-**Can both decay channels be described by a single $\Sigma(1670)$ resonance?**
-
-or
-
-**Is an additional production amplitude (or resonance) required?**
+for helicity amplitudes.
 
 
-# Coupled-Channel Analysis (Kamano)
+# Formation amplitude
 
-Kamano et al. performed a dynamical coupled-channel analysis using only two-body reactions,
+The simplest resonance amplitude is
 
 $$
-\bar KN,\quad \pi\Sigma, \quad \pi\Lambda,\quad \eta\Lambda,\quad K\Xi.
+T(W)=B(W)+\frac{g_{\bar KN}g_{\Sigma\pi}}{M_R^2-W^2-iM_R\Gamma(W)}.
 $$
 
-For the $I=1,\ J^P=3/2^-$ partial wave, they obtained the pole
+The formation fit determines
+
+* resonance pole
+* resonance width
+* decay coupling
+
+These quantities are later used as constraints.
+
+
+# Production amplitude
+
+The production reaction is modeled as
 
 $$
-M_R=1669-i32~{\rm MeV}.
-$$
-
-The corresponding pole width is
-
-$$
-\Gamma=-2\,{\rm Im}(M_R)=64~{\rm MeV}.
-$$
-
-The extracted branching ratio is
-
-| Channel | Branching Ratio |
-|----------|----------------:|
-| $\pi\Sigma$ | 46.5 % |
-| $\bar KN$ | 12.1 % |
-| $\pi\Sigma^*$ | 30.9 % |
-
-The residue for $\bar KN\rightarrow\pi\Sigma$ is $R_{\pi\Sigma,\bar KN}=7.97e^{-i21^\circ}\ {\rm MeV}$.
-
-These quantities constrain the two-body $D_{13}$ resonance.
-
-# Basic Assumption
-
-Assume the production amplitude can be factorized as
-
-$$
-\mathcal A=P(\theta)\times G_R\times g.
+\mathcal M=P(W,\theta)\,G_R(W)\,g_f,
 $$
 
 where
-* $P(\theta)$ : production amplitude
-* $G_R$ : resonance propagator
-* $g$ : decay coupling
 
-Since Timmermans provides only angular distributions integrated over the resonance mass, $G_R$ is absorbed into the normalization.
-Therefore, only $P(\theta)$ is fitted in the current analysis.
+* $P(W,\theta)$ : production amplitude
+* $G_R(W)$ : resonance propagator
+* $g_f$ : decay coupling
 
+The resonance propagator is exactly the same one extracted from the formation fit.
+
+Only the production amplitude is newly introduced.
+
+
+# Differential cross section
+
+The observable becomes
+
+$$
+\frac{d\sigma}{d\Omega}=\left|P(W,\theta)G_R(W)g_f\right|^2.
+$$
+
+Unlike the previous Legendre-coefficient model,
+
+the resonance is introduced directly at the amplitude level.
+
+
+# Connecting to Timmermans
+
+Timmermans measured the production angle
+
+$$
+\theta_p=\angle(\vec p_p,\vec p_{\Sigma(1670)})
+$$
+
+in the overall center-of-mass frame.
+
+The production fit therefore predicts
+
+$$
+\frac{d\sigma}{d\cos\theta_p}.
+$$
+
+This observable depends only on
+
+* production amplitude
+* resonance propagator
+* decay coupling
+
+
+# Common resonance hypothesis
+
+The simplest hypothesis assumes
+
+* one resonance
+* common production amplitude
+* different overall branching ratios only.
+
+For two decay modes,
+
+$$
+\Sigma\pi
+$$
+
+and
+
+$$
+\Lambda(1405)\pi,
+$$
+
+the amplitudes become
+
+$$
+\mathcal M_{\Sigma\pi}=P(\theta)G_R g_{\Sigma\pi},
+$$
+
+$$
+\mathcal M_{\Lambda\pi}=P(\theta)G_R g_{\Lambda\pi}.
+$$
+
+Since the production amplitude is identical,
+
+their normalized angular distributions should also be identical.
+
+Only the normalization changes.
+
+
+# When does this hypothesis fail?
+
+If the measured angular distributions are significantly different,
+
+then at least one of the following must be true.
+
+## Case 1
+
+Different channel-dependent background.
+
+$$
+\mathcal M=P\,G_R\,g_f+B_f.
+$$
+
+
+## Case 2
+
+Different production mechanisms.
+
+$$
+\mathcal M=(P_1+c_fP_2)G_Rg_f.
+$$
+
+
+## Case 3
+
+Two nearby resonances.
+
+$$
+\mathcal M=P_1G_1g_1+P_2G_2g_2.
+$$
+
+This is the historical interpretation suggested by Eberhard.
 
