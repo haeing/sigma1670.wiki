@@ -304,6 +304,33 @@ For example, a 64-start data-only fit is
 root -l -b -q 'fit-formation-amplitude.cc(64,false)'
 ```
 
+### Local-minimum diagnostics
+
+Every multi-start trial is retained, including failed convergence attempts.
+For each start the code stores
+
+- convergence flag and Minuit status;
+- $\chi^2_{\rm data}$ and $\chi^2_{\rm prior}$;
+- fitted pole mass $M$;
+- fitted width $\Gamma$.
+
+The diagnostic PDF contains four views:
+
+1. the distribution of final $\chi^2_{\rm total}$ values;
+2. final $\chi^2$ versus start index;
+3. the fitted solutions in the $M$--$\Gamma$ plane;
+4. $\Delta\chi^2$ versus fitted mass.
+
+The corresponding ROOT `TNtuple`, `multistart_trials`, preserves every trial
+for later clustering or a larger ensemble study.
+
+Multiple separated peaks in the final-$\chi^2$ distribution or separated
+groups in the $M$--$\Gamma$ plane demonstrate competing local minima. Repeated
+convergence to the same lowest basin increases confidence in that solution,
+but a finite random multi-start ensemble cannot mathematically prove that it
+is the global minimum. A targeted profile-likelihood scan and larger start
+ensemble are still required for that claim.
+
 ## Outputs
 
 The macro writes:
@@ -313,6 +340,8 @@ The macro writes:
 | `Formation_Amplitude_Fit.pdf` | Cover page and all 57 fitted angular distributions |
 | `Formation_Amplitude_Fit.root` | Parameters, errors, data graphs and model curves |
 | `Formation_Amplitude_Fit_Summary.md` | Machine-readable fit summary in Markdown |
+| `Formation_Amplitude_MultiStart.pdf` | Final-$\chi^2$ distribution and solution-basin plots |
+| `Formation_Amplitude_MultiStart.root` | All trial results, graphs and `multistart_trials` ntuple |
 
 ## First 24-start result
 
@@ -330,6 +359,18 @@ but other local minima were also found. The fit quality is substantially better
 than the common-channel Legendre/Breit--Wigner model, but
 $\chi^2/ndf\simeq3.6$ is still unacceptable for a precision amplitude
 interpretation.
+
+For the deterministic 24-start ensemble, the lowest total chi-square basin is
+
+$$
+\chi^2_{\rm total}=3350.65,
+$$
+
+and is reached by starts 6, 17 and 20. A nearby competing basin occurs around
+$\chi^2_{\rm total}=3361.47$, while several higher basins populate the range
+from roughly 3391 to 3513. This is direct evidence that the likelihood has
+multiple local minima. The repeated lowest solution is the best basin found so
+far, not a proof of the absolute global minimum.
 
 The initial pole solution is near
 
