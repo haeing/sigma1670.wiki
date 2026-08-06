@@ -1,33 +1,31 @@
-# Production Amplitude Analysis
+# Production Legendre Analysis
 
 ## Status
 
-This page documents the hierarchical production-angle fit implemented in
-`production/production-fit.cc`. It connects the Timmermans production data to
-the $\Sigma(1670)$ formation result without pretending that the present
-one-dimensional production data can measure the pole again.
+`production/production-fit.cc` performs a simultaneous Legendre-order analysis
+of the four Timmermans production-angle distributions. The observable is
+$x=\cos\theta_p$, with the target-proton direction used as the reference for
+the $\Sigma(1670)$ production angle in the overall center-of-mass frame.
 
-## Input and reaction
+This fit is deliberately phenomenological. It first determines how much
+angular structure the data require before introducing a dynamical production
+mechanism.
 
-The macro reads all four `TGraphErrors` objects from
-`data/Sigma1670PlusPiMinus.root`. They contain 46 weighted-yield points at a
-$K^-$ beam momentum of 4.2 GeV/c.
+## Input data
 
-| Dataset | Decay mode | Reconstructed final state | Points |
+The macro reads 46 points from `data/Sigma1670PlusPiMinus.root`.
+
+| Dataset | Decay mode | Final state | Points |
 |---|---|---|---:|
 | A | $\Lambda(1405)\pi$ | $\Sigma^+\pi^-\pi^+\pi^-$ | 7 |
 | B | $\Sigma\pi$ | $\Sigma^0\pi^+\pi^-$ | 17 |
 | C | $\Lambda(1405)\pi$ | $\Sigma^-\pi^+\pi^+\pi^-$ | 10 |
 | D | $\Sigma\pi$ | $\Sigma^+\pi^0\pi^-$ | 12 |
 
-The fitted coordinate is $x=\cos\theta_p$, where the production angle is
-defined using the target-proton direction and the $\Sigma(1670)$ direction in
-the overall center-of-mass frame.
-
 ## Connection to formation
 
-The production macro reads `formation/Formation_Amplitude_Fit.root` and records
-the common $I=1$, $D_{13}$ state,
+The macro reads the common $I=1$, $D_{13}$ information from
+`formation/Formation_Amplitude_Fit.root`,
 
 $$
 M_{1670}=1.67660\pm0.00231\ {\rm GeV},
@@ -37,150 +35,111 @@ $$
 \Gamma_{1670}=0.05221\pm0.00549\ {\rm GeV}.
 $$
 
-These values are fixed physics metadata in the present fit. The Timmermans
-ROOT file contains angular yields integrated over the selected resonance mass
-region, rather than $d^2N/(dm\,d\cos\theta_p)$. Consequently the propagator
-factor is absorbed into each dataset normalization and $M_{1670}$ and
-$\Gamma_{1670}$ cannot be identified from these graphs alone.
+These are stored in the production output as formation metadata. They are not
+floated in the production angular fit because the present graphs contain no
+$\Sigma\pi$ or $\Lambda(1405)\pi$ invariant-mass axis. After integration over
+the selected resonance region, the propagator and decay coupling are absorbed
+into the independent dataset normalizations.
 
-This is therefore a formation-informed production-shape test, not yet a full
-joint formation--production likelihood.
+## Legendre model
 
-## Production amplitude
-
-The phenomenological production amplitude is a coherent forward and backward
-sum,
+For dataset $i$ and maximum order $L$,
 
 $$
-P_f(x)=F(x)+r_f e^{i\phi_f}B(x),
+Y_i(x)=N_i\left[P_0(x)+\sum_{\ell=1}^{L}r_{g(i),\ell}P_\ell(x)\right],
 $$
 
-with
+where $N_i>0$ is fitted through $N_i=e^{n_i}$. Thus
+$r_{g(i),\ell}=a_\ell/a_0$ describes the normalized angular shape and each
+dataset retains its own yield normalization.
+
+The code fits $L=0,1,2,3$ and overlays all four orders on the same panels.
+This is a Legendre expansion of the differential yield, not a complex
+partial-wave amplitude. In particular, a coefficient $a_\ell$ should not be
+identified one-to-one with an orbital-angular-momentum amplitude.
+
+## Shape-sharing tests
+
+Two simultaneous fits are performed at every order.
+
+### All-channel common shape
+
+All datasets share the same ratios,
 
 $$
-F(x)=\exp\left[\frac{b_F}{2}(x-1)\right],
+r_{A,\ell}=r_{B,\ell}=r_{C,\ell}=r_{D,\ell}.
 $$
 
-$$
-B(x)=\exp\left[-\frac{b_B}{2}(x+1)\right].
-$$
+Only $N_A,N_B,N_C,N_D$ differ.
 
-The prediction for dataset $i$ is
+### Decay-mode shapes
 
-$$
-N_i(x)=e^{n_i}\left|P_{f(i)}(x)\right|^2.
-$$
-
-The four $n_i$ are independent log normalizations. They absorb event count,
-acceptance, branching fraction and the mass-integrated resonance factor.
-
-The forward/backward decomposition is an economical production model. It is
-not a partial-wave expansion in the $\Sigma(1670)$ decay angle and neither
-component should be identified with a second resonance.
-
-## Hypotheses
-
-### H0: one common production shape
-
-All four final states share $b_F$, $b_B$, $r$ and $\phi$. Only their
-normalizations differ,
+A and C share the $\Lambda(1405)\pi$ ratios, while B and D share the
+$\Sigma\pi$ ratios,
 
 $$
-P_A=P_B=P_C=P_D.
-$$
-
-This is the strict single-common-production-mechanism hypothesis discussed in
-`Analysis.md`.
-
-### H1: decay-mode-dependent production shapes
-
-Datasets A and C share one relative amplitude, while B and D share another,
-
-$$
-P_A=P_C=P_{\Lambda(1405)\pi},
+r_{A,\ell}=r_{C,\ell}=r_{\Lambda(1405)\pi,\ell},
 $$
 
 $$
-P_B=P_D=P_{\Sigma\pi}.
+r_{B,\ell}=r_{D,\ell}=r_{\Sigma\pi,\ell}.
 $$
 
-The slopes $b_F$ and $b_B$ remain common. H1 adds only two parameters relative
-to H0: a second $\log r$ and phase.
+This is only a test of whether the normalized angular distributions differ by
+decay mode. It is not a hypothesis about one or two resonances.
 
-## Minimization
+## Current order scan
 
-Both hypotheses use deterministic 32-start Minuit2/MIGRAD fits. Every tested
-start converged to the same displayed minimum for both H0 and H1 in the
-current run. This is reassuring for this small model, although it is not a
-mathematical proof of a global minimum.
+| Shape sharing | Order | $\chi^2$/ndf | AIC | BIC |
+|---|---:|---:|---:|---:|
+| All-channel | 0 | 382.49/42 | 390.49 | 397.81 |
+| All-channel | 1 | 330.21/41 | 340.21 | 349.35 |
+| All-channel | 2 | 227.39/40 | 239.39 | 250.36 |
+| All-channel | 3 | 213.24/39 | 227.24 | 240.04 |
+| Decay-mode | 0 | 382.49/42 | 390.49 | 397.81 |
+| Decay-mode | 1 | 291.41/40 | 303.41 | 314.38 |
+| Decay-mode | 2 | 206.40/38 | 222.40 | 237.03 |
+| Decay-mode | 3 | 156.99/36 | 176.99 | 195.27 |
 
-Run from `production/` with
+Both information criteria prefer $P_0+P_1+P_2+P_3$ and favor separate
+decay-mode shapes over a single common shape. At $L=3$ the improvement is
+
+$$
+\Delta\chi^2=213.24-156.99=56.25
+$$
+
+for three additional shape coefficients.
+
+However, even the best tested model has $\chi^2/ndf\simeq4.36$. A cubic
+Legendre expansion with decay-mode sharing is therefore not an adequate final
+description. The strong forward structure may require higher orders, a
+different angular basis, acceptance treatment, or a physical production
+amplitude. The order scan should be used as a diagnostic for that next step.
+
+## Running and outputs
+
+Run from `production/`:
 
 ```bash
-root -l -b -q -e '.L production-fit.cc+' \
-  -e 'production_fit(32);'
+root -l -b -q -e '.L production-fit.cc+' -e 'production_fit(12);'
 ```
-
-## Current result
-
-| Hypothesis | $\chi^2$ | ndf | AIC | BIC |
-|---|---:|---:|---:|---:|
-| H0: common shape | 119.467 | 38 | 135.467 | 150.097 |
-| H1: decay-mode shapes | 61.187 | 36 | 81.187 | 99.474 |
-
-Thus
-
-$$
-\Delta\chi^2_{H0-H1}=58.28
-$$
-
-for two additional parameters. Both AIC and BIC strongly favor H1. The
-per-dataset contributions are
-
-| Dataset | H0 $\chi^2$ | H1 $\chi^2$ |
-|---|---:|---:|
-| A | 10.73 | 5.05 |
-| B | 39.88 | 29.15 |
-| C | 22.30 | 7.97 |
-| D | 46.55 | 19.02 |
-
-The result rejects identical normalized angular shapes for the
-$\Lambda(1405)\pi$ and $\Sigma\pi$ decay samples within this model. It does not
-by itself demonstrate an additional pole: decay-mode-dependent backgrounds,
-acceptance and production dynamics can produce the same effect.
-
-The H1 best fit places $b_B$ at its lower bound, approximately zero. This means
-the nominal backward component is effectively angle-independent in the fitted
-region. Together with $\chi^2/ndf\simeq1.70$, this indicates that the
-two-exponential ansatz is still incomplete and its individual parameters
-should not yet receive a detailed dynamical interpretation.
-
-## Outputs
 
 | File | Content |
 |---|---|
-| `production-fit.pdf` | Cover page followed by A--D data with H0 and H1 curves |
-| `production-fit.root` | Formation metadata, named fit parameters, data and curves in H0/H1 directories |
-| `production-fit-summary.md` | Numerical result and per-dataset $\chi^2$ |
+| `production-fit.pdf` | Cover, all-channel order comparison and decay-mode order comparison |
+| `production-fit.root` | Formation metadata and every fitted order, parameter, dataset and curve |
+| `production-fit-summary.md` | AIC/BIC, coefficients, errors and dataset-level $\chi^2$ |
 
-## Requirements for a true joint fit
+## Next connection step
 
-A common pole fit requires production data binned in both invariant mass and
-production angle. The event prediction would then be
-
-$$
-N_{f,ij}=\mathcal L\int_{i,j}dm\,dx\,
-\epsilon_f(m,x)\Phi_f(m,x)
-\left|P_f(x)G_{1670}(m)g_f+B_f(m,x)\right|^2,
-$$
-
-and the minimized objective could be
+The Legendre scan identifies the angular complexity that a later production
+amplitude must reproduce. A genuine common-pole fit requires production data
+in both invariant mass and production angle,
 
 $$
-\chi^2_{\rm joint}=\chi^2_{\rm formation}+\chi^2_{\rm production}.
+\frac{d^2N_f}{dm\,d\cos\theta_p},
 $$
 
-That stage requires invariant-mass spectra or event-level data, efficiency and
-resolution information, and channel-specific background models. Only then
-should $M_{1670}$, $\Gamma_{1670}$ and consistently normalized decay couplings
-be shared as fitted parameters.
+plus efficiency, resolution and background information. Only with that input
+can the same $G_{1670}(m)$, $M_{1670}$ and $\Gamma_{1670}$ be fitted jointly
+with the formation distributions.
