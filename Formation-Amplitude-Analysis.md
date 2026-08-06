@@ -182,7 +182,7 @@ metrics.
 
 ## Sigma(1660) P11 pole
 
-The update adds an explicit $I=1$, $J^P=1/2^+$ pole to the $P_{11}$ wave,
+Here we add an explicit $I=1$, $J^P=1/2^+$ pole to the $P_{11}$ wave,
 
 $$
 T^{I=1}_{P11}(W)=B_{P11}+
@@ -193,7 +193,7 @@ $$
 
 The broad external constraints follow the conventional Breit--Wigner ranges
 in the [PDG 2025 $\Sigma(1660)$ listing](https://pdg.lbl.gov/2025/listings/rpp2025-list-sigma-1660.pdf):
-$M=1640$--$1680$ MeV and $\Gamma=100$--$300$ MeV. The implementation uses
+$M$=1640-1680 MeV and $\Gamma$=100-300 MeV. The implementation uses
 $M_{1660}=1.660\pm0.020$ GeV and
 $\Gamma_{1660}=0.200\pm0.100$ GeV as deliberately weak Gaussian priors.
 
