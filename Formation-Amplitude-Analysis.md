@@ -107,13 +107,11 @@ $$
 q_c(W)=p(W;m_{\Sigma_c},m_{\pi_c}).
 $$
 
-The charged and neutral masses are therefore not averaged when calculating the
-observable phase-space factor.
+The charged and neutral masses are therefore not averaged when calculating the observable phase-space factor.
 
 ## Partial-wave convention
 
-For spin-zero meson scattering from a spin-1/2 baryon, the non-spin-flip and
-spin-flip amplitudes are
+For spin-zero meson scattering from a spin-1/2 baryon, the non-spin-flip and spin-flip amplitudes are
 
 $$
 F^I(W,\theta)=\sum_\ell
@@ -148,10 +146,10 @@ $$
 G^I=-T^I_P P_1^1(\cos\theta)-T^I_D P_2^1(\cos\theta).
 $$
 
-The odd $P_1(\cos\theta)$ term permits the forward--backward asymmetry through
-$S$--$P$ and $P$--$D$ interference. This is particularly important for the
+The odd $P_1(\cos\theta)$ term permits the forward-backward asymmetry through
+S-P and P-D interference. This is particularly important for the
 $\Sigma^+\pi^-$ distributions, which the S+D-only model was forced to describe
-with an exactly forward--backward-symmetric cross section.
+with an exactly forward-backward-symmetric cross section.
 
 The constant imaginary part of $S_{01}$ is fixed to zero. This chooses the
 otherwise unobservable overall amplitude phase.
@@ -163,6 +161,8 @@ The S-wave backgrounds are expanded around $W_0=1.67$ GeV,
 $$
 z=\frac{W-W_0}{0.10\ {\rm GeV}}.
 $$
+
+The normalization factor 0.10 GeV does not affect the extracted resonance parameters or observables. It only rescales the polynomial coefficients and improves the numerical stability of the minimization.
 
 The first implementation uses
 
