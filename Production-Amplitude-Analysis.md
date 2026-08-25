@@ -147,11 +147,13 @@ This is a Legendre expansion of the differential yield, not a complex
 partial-wave amplitude. In particular, a coefficient $a_\ell$ should not be
 identified one-to-one with an orbital-angular-momentum amplitude.
 
-## Shape-sharing tests
+## Single-resonance sufficiency tests
 
-Two simultaneous fits are performed at every order.
+Two nested single-resonance fits are performed at every order. Their purpose
+is to distinguish failure of strict factorization from failure of the known
+$\Sigma(1670)$ hypothesis itself.
 
-### All-channel common shape
+### S0: one Sigma(1670), strict factorization
 
 All datasets share the same ratios,
 
@@ -161,7 +163,11 @@ $$
 
 Only $N_A,N_B,N_C,N_D$ differ.
 
-### Decay-mode shapes
+S0 represents one known $\Sigma(1670)$ with production and decay fully
+factorized after angular integration. It is the strictest version of the
+single-resonance hypothesis.
+
+### S1: one Sigma(1670), effective decay responses
 
 A and C share the $\Lambda(1405)\pi$ ratios, while B and D share the
 $\Sigma\pi$ ratios,
@@ -179,6 +185,11 @@ decay mode. It is not a hypothesis about one or two resonances, and the fitted
 $r_{f,\ell}$ are observed effective coefficients rather than separate
 production amplitudes.
 
+S1 still contains the same single known $\Sigma(1670)$. Its additional
+coefficients represent the combined effect of the P-wave and D-wave decay
+analyzers, acceptance and channel-dependent background. Without a simulated
+response, these contributions cannot be separated.
+
 At the current one-dimensional level it is useful to interpret them as
 
 $$
@@ -194,16 +205,16 @@ modes.
 
 ## Current order scan
 
-| Shape sharing | Order | $\chi^2$/ndf | AIC | BIC |
-|---|---:|---:|---:|---:|
-| All-channel | 0 | 382.49/42 | 390.49 | 397.81 |
-| All-channel | 1 | 330.21/41 | 340.21 | 349.35 |
-| All-channel | 2 | 227.39/40 | 239.39 | 250.36 |
-| All-channel | 3 | 213.24/39 | 227.24 | 240.04 |
-| Decay-mode | 0 | 382.49/42 | 390.49 | 397.81 |
-| Decay-mode | 1 | 291.41/40 | 303.41 | 314.38 |
-| Decay-mode | 2 | 206.40/38 | 222.40 | 237.03 |
-| Decay-mode | 3 | 156.99/36 | 176.99 | 195.27 |
+| Model | Order | $\chi^2$/ndf | Goodness $p$ | AIC | BIC |
+|---|---:|---:|---:|---:|---:|
+| S0 | 0 | 382.49/42 | $1.7\times10^{-56}$ | 390.49 | 397.81 |
+| S0 | 1 | 330.21/41 | $7.3\times10^{-47}$ | 340.21 | 349.35 |
+| S0 | 2 | 227.39/40 | $4.7\times10^{-28}$ | 239.39 | 250.36 |
+| S0 | 3 | 213.24/39 | $7.1\times10^{-26}$ | 227.24 | 240.04 |
+| S1 | 0 | 382.49/42 | $1.7\times10^{-56}$ | 390.49 | 397.81 |
+| S1 | 1 | 291.41/40 | $6.4\times10^{-40}$ | 303.41 | 314.38 |
+| S1 | 2 | 206.40/38 | $5.0\times10^{-25}$ | 222.40 | 237.03 |
+| S1 | 3 | 156.99/36 | $4.7\times10^{-17}$ | 176.99 | 195.27 |
 
 Both information criteria prefer $P_0+P_1+P_2+P_3$ and favor separate
 decay-mode shapes over a single common shape. At $L=3$ the improvement is
@@ -214,11 +225,33 @@ $$
 
 for three additional shape coefficients.
 
+The nested-test probability for this improvement is approximately
+
+$$
+p(\Delta\chi^2;3)=3.7\times10^{-12}.
+$$
+
+Therefore the strict S0 factorization of the observed one-dimensional shapes
+is strongly rejected. This does not reject one known $\Sigma(1670)$: S1 is
+also a single-resonance model and permits its two decay modes to project the
+common production polarization differently.
+
 However, even the best tested model has $\chi^2/ndf\simeq4.36$. A cubic
 Legendre expansion with decay-mode sharing is therefore not an adequate final
-description. The strong forward structure may require higher orders, a
+description, with a goodness probability of only about
+$4.7\times10^{-17}$. The strong forward structure may require higher orders, a
 different angular basis, acceptance treatment, or a physical production
 amplitude. The order scan should be used as a diagnostic for that next step.
+
+The conclusion from the current data is consequently:
+
+1. one $\Sigma(1670)$ with identical observed normalized shapes is
+   insufficient;
+2. one $\Sigma(1670)$ with unconstrained effective decay responses is not yet
+   adequately described by the cubic Legendre model;
+3. an additional resonance is not identifiable from this result because its
+   effect is degenerate with decay response and background in mass-integrated
+   one-dimensional data.
 
 ## Running and outputs
 
